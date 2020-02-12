@@ -1,9 +1,3 @@
-`               ___ \___  | _ \   _ \_ | `
-  `__| __ `__ \    ) |   / |   | |   | | `
- `|    |   |   |  __/   /  |   | |   | | `
-`_|   _|  _|  _|_____|_/  \___/ \___/ _| `
-
-
 01) Introduzione (FIX)
 02) Definizione degli asset
 02a) --> General Manual e Decalogo
