@@ -1,12 +1,8 @@
-               ___ \___  | _ \   _ \_ | 
-  __| __ `__ \    ) |   / |   | |   | | 
- |    |   |   |  __/   /  |   | |   | | 
-_|   _|  _|  _|_____|_/  \___/ \___/ _| 
+`               ___ \___  | _ \   _ \_ | `
+  `__| __ `__ \    ) |   / |   | |   | | `
+ `|    |   |   |  __/   /  |   | |   | | `
+`_|   _|  _|  _|_____|_/  \___/ \___/ _| `
 
--------------------------------------------------------------------------------
-(WIP) in lavorazione
-(FIX) punto chiuso ma alcune frasi sono incomplete, oppure ci sono parole con errori di ortografia
--------------------------------------------------------------------------------
 
 01) Introduzione (FIX)
 02) Definizione degli asset
@@ -124,13 +120,13 @@ quando gli ispettori della normativa verificheranno gli asset.
 Di seguito una tabella che mostra due asset.
 
 Tabella 02#T
-+-------------------+-----------------------+------------+------------------------+------------+
-| Categoria dati    | Ubicazione            | Criticità  | Grado confidenzialità  | Accesso    |
-*-------------------+-----------------------+------------+------------------------+------------+
-| codice software X | github                | bassa      | confindenziale         | reparto X  |
-+-------------------+-----------------------+------------+------------------------+------------+
-| gestione progetti | www.tracking2info.xx  | bassa      | diffuso internamente   | reparto G  |
-+-------------------+-----------------------+------------+------------------------+------------+
+`+-------------------+-----------------------+------------+------------------------+------------+`
+`| Categoria dati    | Ubicazione            | Criticità  | Grado confidenzialità  | Accesso    |`
+`*-------------------+-----------------------+------------+------------------------+------------+`
+`| codice software X | github                | bassa      | confindenziale         | reparto X  |`
+`+-------------------+-----------------------+------------+------------------------+------------+`
+`| gestione progetti | www.tracking2info.xx  | bassa      | diffuso internamente   | reparto G  |`
+`+-------------------+-----------------------+------------+------------------------+------------+`
 
 
 Un'altro aspetto fondamentale riguarda il trattamento dei dati dell'organizzazione in paesi fuori dal territorio europeo (scrivo europeo, in quanto questa guida è stata scritta pensando ad un'organizzazione che opera nel territorio italiano).
@@ -274,17 +270,17 @@ Per regolamentare definitivamente l'inventario, possiamo creare un registro elet
 Riporto una tabella di esempio,
 
 Tabella 03a#T
-'-------------+-------------------------------+----------------+---------+
-| Nome utente |   Modello dispositivo         | Asset          | Codice  |
-+-------------+-------------------------------+----------------+---------+
-| Ilaria V.   | Portatile Azut 330gt          | reparto N3     | RM00601 |
-+-------------+-------------------------------+----------------+---------+
-| Mario T.    | Computer JP 8001 serie B1     | reparto Q4     | RM00703 |
-+-------------+-------------------------------+----------------+---------+
-| -           | Router internet               | organizzazione | RM00101 |
-+-------------+-------------------------------+----------------+---------+
-| -           | Server Alfa gestione paghe    | organizzazione | RM00203 |
-`-------------+-------------------------------+----------------+---------'
+`'-------------+-------------------------------+----------------+---------+`
+`| Nome utente |   Modello dispositivo         | Asset          | Codice  |`
+`+-------------+-------------------------------+----------------+---------+`
+`| Ilaria V.   | Portatile Azut 330gt          | reparto N3     | RM00601 |`
+`+-------------+-------------------------------+----------------+---------+`
+`| Mario T.    | Computer JP 8001 serie B1     | reparto Q4     | RM00703 |`
+`+-------------+-------------------------------+----------------+---------+`
+`| -           | Router internet               | organizzazione | RM00101 |`
+`+-------------+-------------------------------+----------------+---------+`
+`| -           | Server Alfa gestione paghe    | organizzazione | RM00203 |`
+``-------------+-------------------------------+----------------+---------'`
 
 Anche dispositivi generali (router, firewall, server) usati da ogni reparto dell'organizzazione, dovranno
 essere inventariati. Ogni dispositivo fisico, dovrà essere etichettato con il codice scelto.
@@ -545,11 +541,10 @@ Saluti.
 data, _________________________________
 
 
-			Per [__NOME_ORGANIZZAZIONE__]						L'Amministratore di Sistema
-																	per presa visione e accettazione
+			Per [__NOME_ORGANIZZAZIONE__]			L'Amministratore di Sistema
+																	per presa visione e accettazione                                       (titolare)
 
-			______________________________						________________________________
-					(titolare)
+______________________________						________________________________
 
 
 03l) Creazione e revoca degli accesso utente
@@ -562,40 +557,40 @@ per avviarle.
 La procedura da inserire nel General Manual (o da mantenere scritta ed operativa solo come riferimento se il nostro scopo non è ottenere la certificazione),
 è molto semplice. Essa ci permetterà anche di tracciare le operazioni sui tutti gli utenti operativi nell'organizzazione.
 
- .-----------------------------------------------------.
- | E' giunta richiesta tramite portale organizzativo   |
- | di modificare o revocare permessi ad un utente o    |
- |    fornitore. E' stata richiesta la revoca?         |
- .-----------------------------------------------------.
-       | Sì |							| No |
-	   .----.							.----.
-		 |								  |
-	.--------------------------.	.--------------------.
-	| Cancellare il profilo,   |	| E' stata richiesta |
-	| dare conferma con        |	| la creazione di un |
-	| l'effettiva cancellazione|	| nuovo utente?		 |
-	|  della cancellazione **  |	.--------------------.
-	.--------------------------.		| Sì |	  | No |
-										.----.	  .----.
-										  |			|
-						/-----------------]			|
-						|							|
-			.------------------------------.	.--------------------------.
-			| Assegnare al nuovo utente    |	| L'utente è un fornitore  |
-			| i permessi dell'asset in     |	| o collaboratore esterno ?|
-			| cui è coinvolto (****).      |	.--------------------------.
-			| Dare conferma alla richiesta |	|   | Sì |		| No |
-			| pervenuta.                   |		.----.		.----.
-			.------------------------------.		  |			   |
-													  |			   |
-									------------------]		.-------------------------.
-									|						| Modificare i permessi   |
-						.------------------------------.	| come richiesto. Dare    |
-						| Assegnare o creare i 		   |	| conferma alla richiesta |
-						| permessi richiesti.		   |	| pervenuta.              |
-						| Dare conferma alla richiesta |	.-------------------------.
-						| pervenuta. ***               |
-						.------------------------------.
+` .-----------------------------------------------------.`
+ `| E' giunta richiesta tramite portale organizzativo   |`
+ `| di modificare o revocare permessi ad un utente o    |`
+ `|    fornitore. E' stata richiesta la revoca?         |`
+ `.-----------------------------------------------------.`
+       `| Sì |				| No |`
+       `.----.				.----.`
+	 `|		         	  |`
+	`.--------------------------.	.--------------------.`
+	`| Cancellare il profilo,   |	| E' stata richiesta |`
+	`| dare conferma con        |	| la creazione di un |`
+	`| l'effettiva cancellazione|	| nuovo utente?		 |`
+	`|  della cancellazione **  |	.--------------------.`
+	`.--------------------------.		| Sì |	  | No |`
+						`.----.	  .----.`
+						  `|	     |`
+						`/-----------------]			|`
+						`|							|`
+			`.------------------------------.	.--------------------------.`
+			`| Assegnare al nuovo utente    |	| L'utente è un fornitore  |`
+			`| i permessi dell'asset in     |	| o collaboratore esterno ?|`
+			`| cui è coinvolto (****).      |	.--------------------------.`
+			`| Dare conferma alla richiesta |	|   | Sì |		| No |`
+			`| pervenuta.                   |	    .----.		.----.`
+			`.------------------------------.	       |		   |`
+													  `|			   |`
+									`------------------]		.-------------------------.`
+									`|						| Modificare i permessi   |`
+						`.------------------------------.	| come richiesto. Dare    |`
+						`| Assegnare o creare i 		   |	| conferma alla richiesta |`
+						`| permessi richiesti.		   |	| pervenuta.              |`
+						`| Dare conferma alla richiesta |	.-------------------------.`
+						`| pervenuta. ***               |`
+						`.------------------------------.`
 
 (**) Inserisco un'ulteriore descrizione, nel prossimo punto 03q vi sono altri passaggi da attuare quando è richiesta
 la cancelllazione dell'utente (come impostazione auto-risponditore per la casella email da disattivare).
@@ -683,37 +678,37 @@ non essere in grado di cancellare il dato.
 
 Riassumo il caso in una breve procedura,
 
- +-----------------------------------------------+
- | Richiesta di cancellazione, avvio distruzione |
- +-----------------------------------------------+
-			|
-			|
- +----------------------[-------------+
- | Il dato non può essere cancellato, |
- | probabile processo fermo che lo    |
- |        mantiene bloccato?          |
- +------------------------------------+
-     | Sì |					| No |
-	 +----+					+----+
-	   |					  |	    +--------------------------+
-	   |					  [-------->| la procedura è terminata |
-	   |						    +--------------------------+
-	+-------------------------------+
-	| Segnalazione all'operatore    |
-	| Intervento manuale.           |
-	| La notifica è stata ignorata? |
-	+-------------------------------+
-		| Sì |			| No |
-		+----+			+----+
-		  | 			  | 			+--------------------------+
-		  |				  [------------>| la procedura è terminata |
-		  |						+--------------------------+
-		+-[--------------------------+
-		| Lo script di controllo     |
-		| reinvierà una notifica     |
-		| di presenza dati segnalati |
-		| come inattivi              |
-		+----------------------------+
+` +-----------------------------------------------+`
+ `| Richiesta di cancellazione, avvio distruzione |`
+ `+-----------------------------------------------+`
+			`|`
+			`|`
+ `+----------------------[-------------+`
+ `| Il dato non può essere cancellato, |`
+ `| probabile processo fermo che lo    |`
+ `|        mantiene bloccato?          |`
+ `+------------------------------------+`
+     `| Sì |					| No |`
+	 `+----+					+----+`
+	   `|					  |	    +--------------------------+`
+	   `|					  [-------->| la procedura è terminata |`
+	   `|						    +--------------------------+`
+	`+-------------------------------+`
+	`| Segnalazione all'operatore    |`
+	`| Intervento manuale.           |`
+	`| La notifica è stata ignorata? |`
+	`+-------------------------------+`
+		`| Sì |			| No |`
+		`+----+			+----+`
+		  `| 			  | 			+--------------------------+`
+		  `|				  [------------>| la procedura è terminata |`
+		  `|						+--------------------------+`
+		`+-[--------------------------+`
+		`| Lo script di controllo     |`
+		`| reinvierà una notifica     |`
+		`| di presenza dati segnalati |`
+		`| come inattivi              |`
+		`+----------------------------+`
 
 * Cancellazione o revoca accesso utente
 L'utente che ha lasciato l'organizzazione (sia esso come dipendente, o fornitore), il suo profilo e i relativi accessi dovranno essere rimossi il prima possibile.
@@ -756,15 +751,15 @@ Per quanto tempo dovremo mantenere i dati raccolti con le informazioni di access
 Dipende dal tipo di dato che l'operatore può visionare o trattare, effettuando l'accesso. Mostrerò questa tabella, rende un'idea dei tempi di stoccaggio.
 
 Tabella 04#T
-+------------------------------------------------------------------------------------------------+----------+
-| Dato di dominio pubblico (nessun danno economico/immagine se trafugati)                        | 2   anni |
-+------------------------------------------------------------------------------------------------+----------+
-| Dato di dominio pubblico (danni economici o d'immagini se trafugati o persi)                   | 2/3 anni |
-+------------------------------------------------------------------------------------------------+----------+
-| Dato sensibile (abbiamo sottoscritto un contratto con un pubblica amministrazione/ente statale)| 4/5 anni |
-+------------------------------------------------------------------------------------------------+----------+
-| Dato sensibile legato a persona fisiche                                                        | 5 > anni |
-+------------------------------------------------------------------------------------------------+----------+
+`+------------------------------------------------------------------------------------------------+----------+`
+`| Dato di dominio pubblico (nessun danno economico/immagine se trafugati)                        | 2   anni |`
+`+------------------------------------------------------------------------------------------------+----------+`
+`| Dato di dominio pubblico (danni economici o d'immagini se trafugati o persi)                   | 2/3 anni |`
+`+------------------------------------------------------------------------------------------------+----------+`
+`| Dato sensibile (abbiamo sottoscritto un contratto con un pubblica amministrazione/ente statale)| 4/5 anni |`
+`+------------------------------------------------------------------------------------------------+----------+`
+`| Dato sensibile legato a persona fisiche                                                        | 5 > anni |`
+`+------------------------------------------------------------------------------------------------+----------+`
 
 
 05) Procedure di emergenza (WIP)
@@ -772,18 +767,18 @@ Tabella 04#T
 Ho inserito in questo capitolo le procedure base richieste dalla normativa. Consiglio di scriverle mantenendo uno stile di diagramma di flusso, semplificandole, in quanto dovranno essere lette da tutti i dipendenti.
 Gli stessi collaboratori dovranno tenerle presente, ovvero in caso di necessità dovranno sapere dove si trovano, nel nostro manuale generale.
 
- *-----------------------------------------------------------------*
- |  E' stata consegnata un'email che chiede un riscatto in denaro. |
- |                  Conosciamo il mittente?                        |
- *-----------------------------------------------------------------*
-       | Sì |                | No |
-       +----+                +----+
-          |                    |
-          |__+-----+           |
-             | ecc.|           |
-             +-----+        +--[-----+
-                            | azione |
-                            +--------+
+` *-----------------------------------------------------------------*`
+ `|  E' stata consegnata un'email che chiede un riscatto in denaro. |`
+ `|                  Conosciamo il mittente?                        |`
+ `*-----------------------------------------------------------------*`
+       `| Sì |                | No |`
+       `+----+                +----+`
+          `|                    |`
+          `|__+-----+           |`
+             `| ecc.|           |`
+             `+-----+        +--[-----+`
+                            `| azione |`
+                            `+--------+`
 
 Elencherò alcune di queste possibili procedure, 
 
@@ -859,20 +854,14 @@ Pensiamo al salvataggio di una macchina virtuale tramite un procedimento snapsho
 Ebbene questi procedimenti avviati spesso nelle ore notturne o nell'arco della giornata (dove il rischio di perdita dati e ore lavoro è alto), non basta verificare il loro avvio e termine operativo.
 Dobbiamo a seconda del numero di procedure e tipologia di dati che dovranno essere disponibili in caso di disastri o perdite (quindi l'avvio di un ripristino), programmare un procedimento di verifica dei dati salvati.
 Il mio consiglio è quello di programmare il controllo a livello giornaliero, dal lunedì al venerdì, e se possibile alternare il personale che effettuerà la verifica.
-Anche se la base dati da verificare è minima (ad esempio, un set di backup di un solo server gestionale), il controllo nei giorni lavorativi ci permetterà di ridurre il rischio
-di una possibile perdita di informazioni, anche di un solo giorno di inserimento.
-Diverso è per quelle organizzazioni che si occupano di più salvataggi di set di dati, soprattutto per conto terzi. Spesso in queste realtà organizzative, la natura e la tipologia
-del dato da salvare è molto varia. Il personale di controllo dovrà essere istruito per la verifica di ogni informazioni salvata; ad esempio, come verificare se un database
-è stato estratto nel suo formato di salvataggio in modalità completa.Spesso le estrazioni dedicate al backup sono avviate, ma per una serie di interventi interni al database,
-non riescono ad essere terminate.
+Anche se la base dati da verificare è minima (ad esempio, un set di backup di un solo server gestionale), il controllo nei giorni lavorativi ci permetterà di ridurre il rischio di una possibile perdita di informazioni, anche di un solo giorno di inserimento.
+Diverso è per quelle organizzazioni che si occupano di più salvataggi di set di dati, soprattutto per conto terzi. Spesso in queste realtà organizzative, la natura e la tipologia del dato da salvare è molto varia. Il personale di controllo dovrà essere istruito per la verifica di ogni informazioni salvata; ad esempio, come verificare se un database è stato estratto nel suo formato di salvataggio in modalità completa.Spesso le estrazioni dedicate al backup sono avviate, ma per una serie di interventi interni al database, non riescono ad essere terminate.
 Riporto l'esempio di una procedura VIEW o ROUTINE del database MYSQL con un problema, per giunta creata prima di fine giornata lavorativa, e lasciata in uno stato che interromperà
 quasi certamente l'estrazione dati per il procedimento di backup.
 Il numero di controlli da eseguire, deve essere sufficiente per giorno a completare la verifica di tutti i backup in una settimana.
 Se il set completo di tutti i nostri processi backup è pari a settanta, dovremo eseguire quattordici controlli al giorno.
-Il personale inoltre deve seguire una regola molto importante. Se in un determinato giorno lavorativo viene a mancare l'addetto al controllo
-(pensiamo ad una malattia o permesso straordinari), deve essere predisposto un concetto di verifica da parte di altro personale per la nostra procedura di verifica backup.
-Il personale deve essere quindi istruito a preparato ad affrontare situazioni di assenza, al fine di fare il possibile per mantenere attiva nel possibile,
-la procedura di controllo giornaliera.
+Il personale inoltre deve seguire una regola molto importante. Se in un determinato giorno lavorativo viene a mancare l'addetto al controllo (pensiamo ad una malattia o permesso straordinari), deve essere predisposto un concetto di verifica da parte di altro personale per la nostra procedura di verifica backup.
+Il personale deve essere quindi istruito a preparato ad affrontare situazioni di assenza, al fine di fare il possibile per mantenere attiva nel possibile,la procedura di controllo giornaliera.
 La procedura deve essere quindi trascritta, e resa disponibile per essere consultata in uno o più aspetti (di rischio o controllo del tipo di dato) come quelli sopra descritti.
 Riporto alcune domande fondamentali che dovranno essere presenti nella procedura:
 - il backup contiene dati trascritti nelle ultime quarantotto ore in una delle cartelle da verificare?
@@ -1026,25 +1015,25 @@ Semplici dispositivi che sono in grado di gestire la rete wifi e la generazione 
 le parole "Unifi Access".
 Gli amministratori di rete dell'organizzazione dovranno quindi creare una rete dedicata per l'accesso ospite (comunemente chiamata VLAN). Un esempio dello schema.
 
- +-----------------------+				   +---------------------------+
- |  rete organizzazione  |                                 |  rete ospiti (vlan ID xx) |
- |     192.168.2.0/24    |                                 |	172.25.1.0/24          |
- +-----------------------+                                 +---------------------------+
-          \___________________/-------------------\           |
-			      |  apparato  SWITCH |___________/
-			      \-------------------/
-					|
-					|
-					\________________											 
-                                                         |
-						.--------[-----.
-						|   firewall   |
-						.--------------.
-							|
-				@----------@		|
-				| router   |------------/
-				| internet |
-				@----------@
+` +-----------------------+				   +---------------------------+`
+ `|  rete organizzazione  |                                 |  rete ospiti (vlan ID xx) |`
+ `|     192.168.2.0/24    |                                 |	172.25.1.0/24          |`
+ `+-----------------------+                                 +---------------------------+`
+          `\___________________/-------------------\           |`
+			      `|  apparato  SWITCH |___________/`
+			      `\-------------------/`
+					`|`
+					`|`
+					`\________________							 `
+                                                         `|`
+						`.--------[-----.`
+						`|   firewall   |`
+						`.--------------.`
+							`|`
+				`@----------@		|`
+				`| router   |------------/`
+				`| internet |`
+				`@----------@`
 
 In questo scarno esempio, la rete dell'organizzazione è divisa a livello fisico dalla rete ospiti, tramite un apparato switch programmabile (porta per porta ethernet).
 La rete ospiti può comunicare con il mondo internet tramite un aparato firewall che amministra l'instradamento da noi impostato.
@@ -1225,11 +1214,11 @@ assistenza post vendita, dovranno essere inclusi. Per ogni servizio indichiremo 
 Picocola nota, per servizio erogato possiamo intendere il tipo descritto nel punto guida 13.
 
 Tabella 014#T1
-+------------------------------+-------------+
-|  nome servizio erogato       |  RPO (ore)  |
-+------------------------------+-------------+
-| Portale cedole risorse umane |     16      |
-+------------------------------+-------------+
+`+------------------------------+-------------+`
+`|  nome servizio erogato       |  RPO (ore)  |`
+`+------------------------------+-------------+`
+`| Portale cedole risorse umane |     16      |`
+`+------------------------------+-------------+`
 
 Ottenuto l'elenco, cercheremo di raggruppare in processi i servizi. Uno dei modi più semplice e raggruppare i diversi
 reparti dell'organizzazione (che trattano dati), ed elencare per ciascuno le diverse mansioni.
@@ -1238,37 +1227,37 @@ Dovremo assegnare ad essi il valore MAO (maximum acceptable outage), ovvero il t
 potrebbe essere bloccato_____. Di seguito la tabella di esempio.
 
 Tabella 014#T2
-+----------------------+-------------+---------------+--------------+-----+
-|  Processo            | Da 1 a 2    | Da 2 a 4      | Da 4 a 8     | MAO |
-|                      |  ore        |  ore          |  ore         |     |
-+----------------------+-------------+---------------+--------------+-----+
-| Erogazione offerte   | Accettabile | Impatto medio | Impatto alto | ??  |
-|  commerciali         |             |               |              |     |
-+----------------------+-------------+---------------+--------------+-----+
-| Elaborazione         | Impatto     | Impatto alto  | Impatto      | ??  |
-|  buste paga          |  basso      |               |  critico     |     |
-+----------------------+-------------+---------------+--------------+-----+
-| Fornitura servizi di | Impatto     | Impatto basso | Impatto      | ??  |
-|  assistenza          |  basso      |               |  medio       |     |
-+----------------------+-------------+---------------+--------------+-----+
+`+----------------------+-------------+---------------+--------------+-----+`
+`|  Processo            | Da 1 a 2    | Da 2 a 4      | Da 4 a 8     | MAO |`
+`|                      |  ore        |  ore          |  ore         |     |`
+`+----------------------+-------------+---------------+--------------+-----+`
+`| Erogazione offerte   | Accettabile | Impatto medio | Impatto alto | ??  |`
+`|  commerciali         |             |               |              |     |`
+`+----------------------+-------------+---------------+--------------+-----+`
+`| Elaborazione         | Impatto     | Impatto alto  | Impatto      | ??  |`
+`|  buste paga          |  basso      |               |  critico     |     |`
+`+----------------------+-------------+---------------+--------------+-----+`
+`| Fornitura servizi di | Impatto     | Impatto basso | Impatto      | ??  |`
+`|  assistenza          |  basso      |               |  medio       |     |`
+`+----------------------+-------------+---------------+--------------+-----+`
 
 Ad ogni processo collegheremo uno scenario di disastro, che se scaturito potrebbe essere un problema per l'erogazione del processo.
 
 Tabella 014#T3
-		    +-----------------------------------+
-		    |         SCENARI COINVOLTI         |
-+-------------------+--+--+--+--+--+--+--+--+--+--+--+--+
-|  Processo         | 1| 2| 3| 4| 5| 6| 7| 8| 9|10|11|12|
-+-------------------+--+--+--+--+--+--+--+--+--+--+--+--+
-| Offerte           | X| X| X|  | X|  | X|  |  |  |  |  |
-|  commerciali      |  |  |  |  |  |  |  |  |  |  |  |  |
-+-------------------+--+--+--+--+--+--+--+--+--+--+--+--+
-| Elaborazione      | X| X|  |  |  |  |  | X|  |  |  |  |
-|  buste paga       |  |  |  |  |  |  |  |  |  |  |  |  |
-+-------------------+--+--+--+--+--+--+--+--+--+--+--+--+
-| Fornitura servizi |  |  |  | X|  |  |  |  |  |  |  |  |
-|  assistenza       |  |  |  |  |  |  |  |  |  |  |  |  |
-+-------------------+--+--+--+--+--+--+--+--+--+--+--+--+
+`		    +-----------------------------------+`
+		    `|         SCENARI COINVOLTI         |`
+`+-------------------+--+--+--+--+--+--+--+--+--+--+--+--+`
+`|  Processo         | 1| 2| 3| 4| 5| 6| 7| 8| 9|10|11|12|`
+`+-------------------+--+--+--+--+--+--+--+--+--+--+--+--+`
+`| Offerte           | X| X| X|  | X|  | X|  |  |  |  |  |`
+`|  commerciali      |  |  |  |  |  |  |  |  |  |  |  |  |`
+`+-------------------+--+--+--+--+--+--+--+--+--+--+--+--+`
+`| Elaborazione      | X| X|  |  |  |  |  | X|  |  |  |  |`
+`|  buste paga       |  |  |  |  |  |  |  |  |  |  |  |  |`
+`+-------------------+--+--+--+--+--+--+--+--+--+--+--+--+`
+`| Fornitura servizi |  |  |  | X|  |  |  |  |  |  |  |  |`
+`|  assistenza       |  |  |  |  |  |  |  |  |  |  |  |  |`
+`+-------------------+--+--+--+--+--+--+--+--+--+--+--+--+`
 
 Di seguito le descrizione scenari coinvolti.
 
@@ -1294,26 +1283,26 @@ altri dispositivi per riprendere ad erogare il servizio o servizi.
 Tabella gestione scenario
 
 Tabella 014#T4
-.--------+--------------------+-------------------+---------------------------+------------------+------+-----------------.
-| Evento | Scenario specifico | Azione preventiva | Misure di emergenza       | Azioni per le    | RTO* | Analisi rischio |
-|   ID   |                    |                   |   provvisorie             |    risorse       |      |                 |
-+--------+--------------------+-------------------+---------------------------+------------------+------+-----------------+
-|   1    |  Malfunzionamento  |  Verifica tramite | Giunto Alert da sistema   |   Sostituzione   |      |  Probabilità    |
-|        |    nodo fisico     |    sonde monitor  | di monitoraggio. Seguire  |   nodo fisico    |  8   |  danno (basso,  |
-|        |                    |                   |  procedura numero 0001    |   danneggiato    |  ore |   medio, alto)  |
-+--------+--------------------+-------------------+---------------------------+------------------+------+-----------------+
-|   2    |  Possibile distru- |  Manutenzione     | Giunto allarme da impian- |   Ripristino     |  8   |  Probabilità    |
-|        |   zione dispositivi|   impianto anti-  |  to. Seguire procedura    |   terminali      |  ore |   danno basso   |
-|        |    negli uffici    |     incendio      |   numero 0002             |                  |      |                 |
-+--------+--------------------+-------------------+---------------------------+------------------+------+-----------------+
-|   3    |  Furto nei locali  |  Manutenzione     | Giunto allarme da sistema |  Ripristino      |  8   |  Probabilità    |
-|        |   ufficio          |   impianto anti-  | di monitoraggio. Seguire  |  dispositivi     |  ore |   danno medio / |
-|        |                    |    intrusione     |  procedura numero 0003    |                  |      |    alto         |
-+--------+--------------------+-------------------+---------------------------+------------------+------+-----------------+
-|   4    |  Incendi o ufficio | Manutenzione      | Giunto allarme da sistema |  Ripristino      |  2   |  Probabilità    |
-|        |                    |  impianto anti-   | di monitoraggio. Seguire  |   locali ufficio |  ore |    danno media  |
-|        |                    |   incendio        | procedura numero 0004     |                  |      |                 |
-`--------+--------------------+-------------------+---------------------------+------------------+------+-----------------'
+`.--------+--------------------+-------------------+---------------------------+------------------+------+-----------------.`
+`| Evento | Scenario specifico | Azione preventiva | Misure di emergenza       | Azioni per le    | RTO* | Analisi rischio |`
+`|   ID   |                    |                   |   provvisorie             |    risorse       |      |                 |`
+`+--------+--------------------+-------------------+---------------------------+------------------+------+-----------------+`
+`|   1    |  Malfunzionamento  |  Verifica tramite | Giunto Alert da sistema   |   Sostituzione   |      |  Probabilità    |`
+`|        |    nodo fisico     |    sonde monitor  | di monitoraggio. Seguire  |   nodo fisico    |  8   |  danno (basso,  |`
+`|        |                    |                   |  procedura numero 0001    |   danneggiato    |  ore |   medio, alto)  |`
+`+--------+--------------------+-------------------+---------------------------+------------------+------+-----------------+`
+`|   2    |  Possibile distru- |  Manutenzione     | Giunto allarme da impian- |   Ripristino     |  8   |  Probabilità    |`
+`|        |   zione dispositivi|   impianto anti-  |  to. Seguire procedura    |   terminali      |  ore |   danno basso   |`
+`|        |    negli uffici    |     incendio      |   numero 0002             |                  |      |                 |`
+`+--------+--------------------+-------------------+---------------------------+------------------+------+-----------------+`
+`|   3    |  Furto nei locali  |  Manutenzione     | Giunto allarme da sistema |  Ripristino      |  8   |  Probabilità    |`
+`|        |   ufficio          |   impianto anti-  | di monitoraggio. Seguire  |  dispositivi     |  ore |   danno medio / |`
+`|        |                    |    intrusione     |  procedura numero 0003    |                  |      |    alto         |`
+`+--------+--------------------+-------------------+---------------------------+------------------+------+-----------------+`
+`|   4    |  Incendi o ufficio | Manutenzione      | Giunto allarme da sistema |  Ripristino      |  2   |  Probabilità    |`
+`|        |                    |  impianto anti-   | di monitoraggio. Seguire  |   locali ufficio |  ore |    danno media  |`
+`|        |                    |   incendio        | procedura numero 0004     |                  |      |                 |`
+``--------+--------------------+-------------------+---------------------------+------------------+------+-----------------'`
 
 RTO* tempo ripresa operazioni
 
