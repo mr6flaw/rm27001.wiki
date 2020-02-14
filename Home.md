@@ -114,13 +114,7 @@ quando gli ispettori della normativa verificheranno gli asset.
 Di seguito una tabella che mostra due asset.
 
 Tabella 02#T
-`+-------------------+-----------------------+------------+------------------------+------------+`
-`| Categoria dati    | Ubicazione            | Criticità  | Grado confidenzialità  | Accesso    |`
-`*-------------------+-----------------------+------------+------------------------+------------+`
-`| codice software X | github                | bassa      | confindenziale         | reparto X  |`
-`+-------------------+-----------------------+------------+------------------------+------------+`
-`| gestione progetti | www.tracking2info.xx  | bassa      | diffuso internamente   | reparto G  |`
-`+-------------------+-----------------------+------------+------------------------+------------+`
+![](https://www.zonca.it/img/rm27001-02_T.png)
 
 
 Un'altro aspetto fondamentale riguarda il trattamento dei dati dell'organizzazione in paesi fuori dal territorio europeo (scrivo europeo, in quanto questa guida è stata scritta pensando ad un'organizzazione che opera nel territorio italiano).
