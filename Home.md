@@ -2,20 +2,20 @@
 02) Definizione degli asset
 02a) --> General Manual e Decalogo
 03) Richieste preliminari
-03a) --> Creazione dell'inventario dispositivi
-03b) --> Criptatura dei dischi
-03c) --> Gestione unificata ed antivirus
-03d) --> Aggiornamenti di sistema
-03e) --> Disegno rete
-03f) --> Telelavoro
-03g) --> Regolamentare accesso alle caselle aziendali
-03h) --> Permessi per la condivisione dei dati interni all'impresa
-03i) --> Individuare amministratore/i di sistema
-03l) --> Creazione e revoca degli accessi utente
-03m) --> Blocco terminali
-03o) --> Gestione password
-03p) --> Separazione ambienti di sviluppo, test e produzione
-03q) --> Cancellazione dati
+03a) Creazione dell'inventario dispositivi
+03b) Criptatura dei dischi
+03c) Gestione unificata ed antivirus
+03d) Aggiornamenti di sistema
+03e) Disegno rete
+03f) Telelavoro
+03g) Regolamentare accesso alle caselle aziendali
+03h) Permessi per la condivisione dei dati interni all'impresa
+03i) Individuare amministratore/i di sistema
+03l) Creazione e revoca degli accessi utente
+03m) Blocco terminali
+03o) Gestione password
+03p) Separazione ambienti di sviluppo, test e produzione
+03q) Cancellazione dati
 ---)
 04) Registrazioni ed accesso ai log di sistemi operativi
 05) Procedure di emergenza (WIP solo per data breach)
@@ -274,7 +274,7 @@ Tabella 03a#T
 `| -           | Router internet               | organizzazione | RM00101 |`
 `+-------------+-------------------------------+----------------+---------+`
 `| -           | Server Alfa gestione paghe    | organizzazione | RM00203 |`
-``-------------+-------------------------------+----------------+---------'`
+`+-------------+-------------------------------+----------------+---------'`
 
 Anche dispositivi generali (router, firewall, server) usati da ogni reparto dell'organizzazione, dovranno
 essere inventariati. Ogni dispositivo fisico, dovrà essere etichettato con il codice scelto.
@@ -320,17 +320,17 @@ Iphone e sistemi operativi iOS, utilizziamo la funzione "Attiva il Passcode", in
 
 Per i dischi nei computer fissi, comunemente chiamati torrette o desktop.
 Nella maggior parte degli uffici, o aree di lavoro come la produzione, magazzino, officina, eccetera, gli operatori non necessitano di un portatile. Un punto in più, in quanto non esiste un rischio alto, il quale si avvicinerebbe ad una trafugazione o perdita dei dati (esempio, un comune caso di furto della torretta PC).
-Il nostro consulente potrebbe indicarci che un rischio di furto è sempre in agguato, quindi di procedere alla criptatura anche di questi dischi fissi. Consiglierei di criptare i dischi, ma se il modello del computer fisso fosse obsoleto, potete riportare nell'inventario questo dettaglio, e notificare che al prossimo aggiornamento hardware, la fase di criptuara verrà completata.
+Il nostro consulente potrebbe indicarci che un rischio di furto è sempre in agguato, quindi di procedere alla criptatura anche di questi dischi fissi. Consiglierei di criptare i dischi, ma se il modello del computer fisso fosse obsoleto, potete riportare nell'inventario questo dettaglio, e notificare che al prossimo aggiornamento hardware, la fase di criptatura verrà completata.
 Durante un audit di certificazione, un ispettore mi ha confermato che non è necessario criptare i dischi dei computer fissi. Potremo quindi affrontare l'operazione quando inizieremo l'aggiornamento di tutto l'hardware del computer ed installeremo un sistema operativo che prevede facilmente l'attivazione della criptatura dati.
 
-Per i dispositivi server (fisici) già presenti, che non possono essere criptati (finché non verrà eseguito un aggiornamento dell'intero sistema operativo, il quale supporti la criptatura delle partizioni), e sono allocati in un possibile datacenter di proprietà dell'organizazione, è possibile attendere.
+Per i dispositivi server (fisici) già presenti, che non possono essere criptati (finché non verrà eseguito un aggiornamento dell'intero sistema operativo, il quale supporti la criptatura delle partizioni), e sono allocati in un possibile datacenter di proprietà dell'organizzazione, è possibile attendere.
 Scriveremo nelle procedure dedicate o nel general manual, che i dati sono custoditi in un datacenter, cui l'ingresso ad esso è monitorato (accesso dedicato solo a personale autorizzato).
 
 03c) Gestione unificata ed antivirus
 
 La normativa richiede che tutto il software utilizzato nell'impresa sia catalogato.La figura del security manager dovrà catalogare ed approvare ogni software
 (compresi i sistemi operativi) utilizzato nei computer (client, server, e dispositivi mobili).
-Quest'ulitmi dati devono poi essere trascritti ed aggiornati in un apposito registro elettronico (un normale foglio di excel).
+Quest'ultimi dati devono poi essere trascritti ed aggiornati in un apposito registro elettronico (un normale foglio di excel).
 Nella maggioranza dei casi le imprese che si stanno rivolgendo alla certificazione ISO 27001, usano già computer e dispositivi mobili con installato software di vario tipo.
 Ad esempio, Adobe Photoshop, Microsoft Office, programmi gestionali, servizi postali come Exchange, Mdaemon, oppure software di progettazione come Autocad.
 
@@ -494,10 +494,7 @@ per le attività inerenti al trattamento dei dati personali, in considerazione d
 Attività assegnate:
 (qui inseriremo le attività che l'amministratore dovrà svolgere)
 
-Lei è pertanto responsabile di tutte le operazioni connesse al trattamento dei dati personali come sopra indicato e relative
-alle attività dell'organizazzione e, accettando la nomina, si impegna a rispettare le istruzioni con essa impartite, secondo le
-disposizioni del Regolamento UE 2016/679, nonché si impegna a rispettare ogni altra istruzione che Le venisse successivamente
-data a modifica e/o integrazione di quelle di seguito indicate:
+Lei è pertanto responsabile di tutte le operazioni connesse al trattamento dei dati personali come sopra indicato e relative alle attività dell'organizzazione e, accettando la nomina, si impegna a rispettare le istruzioni con essa impartite, secondo le disposizioni del Regolamento UE 2016/679, nonché si impegna a rispettare ogni altra istruzione che Le venisse successivamente data a modifica e/o integrazione di quelle di seguito indicate:
 
 - assicurare che i trattamenti dei dati personali da Lei svolti, nell'interesse e per conto dell'organizzazione, avvengano in modo
 lecito e secondo la correttezza, nel rispetto delle esigenze di legittimità, esattezza, aggiornamento, pertinenza, completezza,
@@ -536,14 +533,14 @@ data, _________________________________
 
 
 Per [__NOME_ORGANIZZAZIONE__]			L'Amministratore di Sistema
-per presa visione e accettazio                                (titolare)
+per presa visione e accettazione                                (titolare)
 
 ______________________________                       ________________________________
 
 
 03l) Creazione e revoca degli accesso utente
 
-Non possiamo che iniziare con una premessa per questo punto. All'interno dell'organizazzione dovrebbe essere operativo il gestore delle risorse
+Non possiamo che iniziare con una premessa per questo punto. All'interno dell'organizzazione dovrebbe essere operativo il gestore delle risorse
 umane. Ruolo che in molti casi è anche mantenuto dal responsabile dell'organizzazione.
 Scrivo questo perché il Security Manager riceverà richieste di creazione, modifica o revoca permessi utenti da ruoli esterni al suo compito.
 Inoltre queste operazioni sugli utenti, sono spesso completate dall'amministratore di sistema, se il Security Manager non ha tutti i permessi
@@ -576,9 +573,9 @@ La procedura da inserire nel General Manual (o da mantenere scritta ed operativa
 			`| Dare conferma alla richiesta |	|   | Sì |		| No |`
 			`| pervenuta.                   |	    .----.		.----.`
 			`.------------------------------.	       |		   |`
-													  `|			   |`
-									`------------------]		.-------------------------.`
-									`|						| Modificare i permessi   |`
+								  `    |		   |`
+					        	`------------------]		.-------------------------.`
+					`|						| Modificare i permessi   |`
 						`.------------------------------.	| come richiesto. Dare    |`
 						`| Assegnare o creare i 		   |	| conferma alla richiesta |`
 						`| permessi richiesti.		   |	| pervenuta.              |`
@@ -587,9 +584,9 @@ La procedura da inserire nel General Manual (o da mantenere scritta ed operativa
 						`.------------------------------.`
 
 (**) Inserisco un'ulteriore descrizione, nel prossimo punto 03q vi sono altri passaggi da attuare quando è richiesta
-la cancelllazione dell'utente (come impostazione auto-risponditore per la casella email da disattivare).
+la cancellazione dell'utente (come impostazione auto-risponditore per la casella email da disattivare).
 
-(***) Ulteriore descrizione che completa la procedura. Il fornitore o utente esterno richiedente accessp ai dati,
+(***) Ulteriore descrizione che completa la procedura. Il fornitore o utente esterno richiedente accesso ai dati,
 dovrà essere prima valutato dal Security Manager. Consultare già il punto 07b della guida in caso vogliate completare con maggiore
 descrizione, questa procedura di creazione e revoca.
 
@@ -605,14 +602,14 @@ Un aiuto, per ridurre il rischio di intrusione, sarà lo screen-saver. Dopo mass
 verrà azionato bloccando la postazione. L'amministratore di rete, può facilmente impostare e distribuire questa politica, su tutti i computer dell'organizzazione.
 Mentre per i telefoni cellulari (smartphone e non), dovrà essere impostato un blocco a livello PIN numerico. La tecnologia di oggi giorno permette anche di
 impostare lo sblocco via impronta digitale.
-Il Securiy Manager dovrà verificare con controlli a campione, che il codice PIN a livello controllo numerico sia presente.
+Il Security Manager dovrà verificare con controlli a campione, che il codice PIN a livello controllo numerico sia presente.
 
 
 03o) Gestione password
 Un punto abbastanza semplice che ci permetterà di essere conforme alla normativa.
 Riporto una serie domande e risposte.
 
-*) Perchè è importante modificare la password del proprio utente di accesso alla rete aziendale o altro tipo di risorse?
+*) Perché è importante modificare la password del proprio utente di accesso alla rete aziendale o altro tipo di risorse?
 Non esiste la certezza che la password usata e qualche volta anche salvata nei dispositivi di uso risorse, non verrà mai letta da ignoti. Programmi offensivi sono costruiti appositamente per trovare password, digitate o mantenute nei computer o cellulari di nuova generazione.
 
 *) Come porre rimedio a questo problema?
